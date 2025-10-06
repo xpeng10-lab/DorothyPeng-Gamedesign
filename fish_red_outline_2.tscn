@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c3xnd77htae6t"]
+
+[ext_resource type="Texture2D" uid="uid://ch35in7ooydsl" path="res://fish_red_outline.png" id="1_tvj7g"]
+
+[node name="FishRedOutline2" type="Sprite2D"]
+scale = Vector2(0.703125, 0.671875)
+texture = ExtResource("1_tvj7g")

@@ -1,0 +1,229 @@
+[gd_scene load_steps=22 format=3 uid="uid://cevixg15ocjqf"]
+
+[ext_resource type="Texture2D" uid="uid://bx5a5ynonasi6" path="res://background_terrain.png" id="1_4d7sh"]
+[ext_resource type="Texture2D" uid="uid://bpaj2qncrx4xh" path="res://terrain_sand_top_b_outline.png" id="2_ir8iy"]
+[ext_resource type="Texture2D" uid="uid://dotjb3rnclnli" path="res://terrain_dirt_top_h_outline.png" id="3_hqns4"]
+[ext_resource type="Texture2D" uid="uid://duhhb20nq7sk3" path="res://seaweed_pink_a_outline.png" id="4_x0ka3"]
+[ext_resource type="Texture2D" uid="uid://brmg34jma0d7i" path="res://seaweed_green_d_outline.png" id="5_0h7mo"]
+[ext_resource type="Texture2D" uid="uid://b5y2sqt5gl2ef" path="res://seaweed_orange_b_outline.png" id="6_nr8wp"]
+[ext_resource type="Texture2D" uid="uid://d1arbgckwssxo" path="res://seaweed_green_a_outline.png" id="7_d2bti"]
+[ext_resource type="Texture2D" uid="uid://brbm3h7kl25p8" path="res://seaweed_grass_a_outline.png" id="8_ta5nu"]
+[ext_resource type="Texture2D" uid="uid://ca7rgla0ao1vf" path="res://rock_b_outline.png" id="9_flf07"]
+[ext_resource type="PackedScene" uid="uid://c3xnd77htae6t" path="res://fish_red_outline_2.tscn" id="10_7vxoj"]
+[ext_resource type="Texture2D" uid="uid://dhnou81xctniw" path="res://fish_brown_outline.png" id="11_ei405"]
+[ext_resource type="Texture2D" uid="uid://1c1551fwit5m" path="res://fish_grey_outline.png" id="12_e8dv2"]
+[ext_resource type="Texture2D" uid="uid://c4hh3lqoi72i5" path="res://fish_pink_outline.png" id="13_2nhjh"]
+[ext_resource type="Texture2D" uid="uid://bbgnqi87yb5s" path="res://fish_red.png" id="14_bjha6"]
+[ext_resource type="Texture2D" uid="uid://dwjr042lv4qdb" path="res://fish_blue_outline.png" id="15_gt76g"]
+[ext_resource type="Texture2D" uid="uid://bf5ocoqqjioyx" path="res://fish_orange_skeleton_outline.png" id="16_1fr6y"]
+[ext_resource type="Texture2D" uid="uid://cr0paer6050ts" path="res://fish_green_outline.png" id="17_2hxjc"]
+[ext_resource type="Texture2D" uid="uid://ch35in7ooydsl" path="res://fish_red_outline.png" id="18_ebxd8"]
+[ext_resource type="Texture2D" uid="uid://cb54tgql2u33a" path="res://bubble_b.png" id="19_2u7jv"]
+[ext_resource type="Texture2D" uid="uid://h357ro4rh325" path="res://bubble_c.png" id="20_24dk6"]
+[ext_resource type="Texture2D" uid="uid://w28myqqtl1xa" path="res://bubble_a.png" id="21_mryly"]
+
+[node name="main" type="Node2D"]
+
+[node name="Ground" type="Sprite2D" parent="."]
+position = Vector2(576, 329)
+scale = Vector2(18.0312, 10.2344)
+texture = ExtResource("1_4d7sh")
+metadata/_edit_lock_ = true
+
+[node name="TerrainSandTopBOutline" type="Sprite2D" parent="Ground"]
+position = Vector2(-14.6412, 49.0504)
+rotation = 0.177761
+scale = Vector2(0.694974, 0.81374)
+texture = ExtResource("2_ir8iy")
+
+[node name="TerrainDirtTopHOutline" type="Sprite2D" parent="Ground"]
+position = Vector2(0.277296, 40.0122)
+scale = Vector2(1.01213, 0.364886)
+texture = ExtResource("3_hqns4")
+
+[node name="SeaweedPinkAOutline" type="Sprite2D" parent="Ground"]
+position = Vector2(26.7314, 24.8183)
+scale = Vector2(0.124783, 0.224427)
+texture = ExtResource("4_x0ka3")
+
+[node name="SeaweedGreenDOutline" type="Sprite2D" parent="Ground"]
+position = Vector2(29.7816, 24.1344)
+scale = Vector2(0.146447, 0.239695)
+texture = ExtResource("5_0h7mo")
+
+[node name="SeaweedOrangeBOutline" type="Sprite2D" parent="Ground"]
+position = Vector2(-14.253, 28.7267)
+scale = Vector2(0.0554593, 0.0977099)
+texture = ExtResource("6_nr8wp")
+
+[node name="SeaweedGreenAOutline" type="Sprite2D" parent="Ground"]
+position = Vector2(-23.4593, 22.571)
+scale = Vector2(0.163778, 0.28855)
+texture = ExtResource("7_d2bti")
+
+[node name="SeaweedGrassAOutline" type="Sprite2D" parent="Ground"]
+position = Vector2(-17.4697, 24.6229)
+scale = Vector2(0.12305, 0.233588)
+texture = ExtResource("8_ta5nu")
+
+[node name="RockBOutline2" type="Sprite2D" parent="Ground"]
+position = Vector2(-24.7903, 25.2824)
+scale = Vector2(0.149047, 0.208397)
+texture = ExtResource("9_flf07")
+
+[node name="RockBOutline" type="Sprite2D" parent="Ground"]
+position = Vector2(-29.4489, 28.7756)
+scale = Vector2(0.0875217, 0.0875217)
+texture = ExtResource("9_flf07")
+
+[node name="fish" type="Node" parent="."]
+
+[node name="FishRedOutline2" parent="fish" instance=ExtResource("10_7vxoj")]
+position = Vector2(932, 120)
+
+[node name="FishBrownOutline2" type="Sprite2D" parent="fish"]
+position = Vector2(475, 296)
+scale = Vector2(0.59375, 0.59375)
+texture = ExtResource("11_ei405")
+
+[node name="FishGreyOutline" type="Sprite2D" parent="fish"]
+position = Vector2(682.5, 279)
+scale = Vector2(1.07812, 1.0625)
+texture = ExtResource("12_e8dv2")
+
+[node name="FishPinkOutline3" type="Sprite2D" parent="fish"]
+position = Vector2(705, 441)
+texture = ExtResource("13_2nhjh")
+
+[node name="FishPinkOutline" type="Sprite2D" parent="fish"]
+position = Vector2(776, 411)
+rotation = -3.14159
+scale = Vector2(1.75806, 1.80777)
+texture = ExtResource("13_2nhjh")
+
+[node name="FishRed" type="Sprite2D" parent="fish"]
+position = Vector2(756, 180)
+rotation = -3.14159
+scale = Vector2(1.4, -1)
+texture = ExtResource("14_bjha6")
+
+[node name="FishBrownOutline" type="Sprite2D" parent="fish"]
+position = Vector2(417.5, 272.5)
+scale = Vector2(1.23438, 1.23438)
+texture = ExtResource("11_ei405")
+
+[node name="FishBlueOutline" type="Sprite2D" parent="fish"]
+position = Vector2(166, 337)
+scale = Vector2(1.51562, 1.42188)
+texture = ExtResource("15_gt76g")
+
+[node name="FishGreenOutline" type="Sprite2D" parent="fish"]
+position = Vector2(617, 322.5)
+scale = Vector2(1.40625, 1.35937)
+texture = ExtResource("12_e8dv2")
+
+[node name="FishOrangeSkeletonOutline" type="Sprite2D" parent="fish"]
+position = Vector2(367, 632.5)
+rotation = 0.282249
+scale = Vector2(1, 0.921875)
+texture = ExtResource("16_1fr6y")
+
+[node name="FishOrangeSkeletonOutline2" type="Sprite2D" parent="fish"]
+position = Vector2(516, 434)
+rotation = 3.05359
+scale = Vector2(1.8152, 1.8152)
+texture = ExtResource("16_1fr6y")
+
+[node name="FishGreenOutline2" type="Sprite2D" parent="fish"]
+position = Vector2(359, 366)
+texture = ExtResource("17_2hxjc")
+
+[node name="FishGreenOutline3" type="Sprite2D" parent="fish"]
+position = Vector2(453, 358)
+texture = ExtResource("17_2hxjc")
+
+[node name="FishGreenOutline4" type="Sprite2D" parent="fish"]
+position = Vector2(270, 426)
+texture = ExtResource("17_2hxjc")
+
+[node name="FishBlueOutline2" type="Sprite2D" parent="fish"]
+position = Vector2(305, 285)
+scale = Vector2(1.34375, 1.34375)
+texture = ExtResource("15_gt76g")
+
+[node name="FishBlueOutline3" type="Sprite2D" parent="fish"]
+position = Vector2(263.5, 342.5)
+scale = Vector2(0.796875, 0.796875)
+texture = ExtResource("15_gt76g")
+
+[node name="FishPinkOutline2" type="Sprite2D" parent="fish"]
+position = Vector2(778.5, 469.5)
+scale = Vector2(1.26562, 1.26562)
+texture = ExtResource("13_2nhjh")
+
+[node name="FishGreyOutline2" type="Sprite2D" parent="fish"]
+position = Vector2(692, 354)
+texture = ExtResource("12_e8dv2")
+
+[node name="FishRedOutline" type="Sprite2D" parent="fish"]
+position = Vector2(873, 193)
+scale = Vector2(1.51562, 1.51562)
+texture = ExtResource("18_ebxd8")
+
+[node name="bubble" type="Node2D" parent="."]
+
+[node name="bubble1" type="Node2D" parent="bubble"]
+
+[node name="BubbleB" type="Sprite2D" parent="bubble/bubble1"]
+position = Vector2(513, 187)
+scale = Vector2(1.40625, 1.54688)
+texture = ExtResource("19_2u7jv")
+
+[node name="BubbleC" type="Sprite2D" parent="bubble/bubble1"]
+position = Vector2(536, 143)
+rotation = -0.0217624
+scale = Vector2(1.80371, 1.80371)
+texture = ExtResource("20_24dk6")
+
+[node name="BubbleA" type="Sprite2D" parent="bubble/bubble1"]
+position = Vector2(486, 177)
+scale = Vector2(1.625, 1.8125)
+texture = ExtResource("21_mryly")
+
+[node name="bubble3" type="Node2D" parent="bubble"]
+position = Vector2(39.0235, -214.044)
+
+[node name="BubbleB" type="Sprite2D" parent="bubble/bubble3"]
+position = Vector2(183.977, 511.044)
+scale = Vector2(1.40625, 1.54688)
+texture = ExtResource("19_2u7jv")
+
+[node name="BubbleC" type="Sprite2D" parent="bubble/bubble3"]
+position = Vector2(136.976, 439.044)
+rotation = 0.6016
+scale = Vector2(1.80371, 1.80371)
+texture = ExtResource("20_24dk6")
+
+[node name="BubbleA" type="Sprite2D" parent="bubble/bubble3"]
+position = Vector2(169.977, 474.044)
+scale = Vector2(1.625, 1.8125)
+texture = ExtResource("21_mryly")
+
+[node name="bubble2" type="Node2D" parent="bubble"]
+position = Vector2(331.549, 73.643)
+
+[node name="BubbleB" type="Sprite2D" parent="bubble/bubble2"]
+position = Vector2(391.451, 64.3569)
+scale = Vector2(1.40625, 1.54688)
+texture = ExtResource("19_2u7jv")
+
+[node name="BubbleC" type="Sprite2D" parent="bubble/bubble2"]
+position = Vector2(390.451, 9.35696)
+rotation = 0.6016
+scale = Vector2(1.80371, 1.80371)
+texture = ExtResource("20_24dk6")
+
+[node name="BubbleA" type="Sprite2D" parent="bubble/bubble2"]
+position = Vector2(416.451, 41.357)
+scale = Vector2(1.625, 1.8125)
+texture = ExtResource("21_mryly")
